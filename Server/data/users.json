@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Emmanuel Juma Okoth",
+        "email":"emmanuel@fineapp.com",
+        "company": {
+            "name": "Fine technologies"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    }
+]
