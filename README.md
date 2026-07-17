@@ -1,4 +1,4 @@
-# FINE Dashboard - User & Post Management System
+# FINE Dashboard - User & Post Management System .
 
 A full-stack web application built as part of the **FinnetTrust Technical Assessment** for the Full-Stack Developer role.
 
