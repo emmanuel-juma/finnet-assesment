@@ -36,7 +36,7 @@ Body-section
     <nav id="nav">
       <a href="index.html">Home</a>
       <a href="posts.html">Posts</a>
-      <a href="profile.html">My profile</a>
+      <a href="profile.html">profile</a>
     </nav>
     <button id="menuBtn">☰</button>
     <button id="themeBtn">
@@ -52,7 +52,37 @@ Body-section
       </svg>
     </button>
   </div>
+
 </header>
+<section id="main">
+  <article>
+    <div class="sign-up">
+      <form>
+        <input id="title" placeholder="Enter post title" type="text">
+        <textarea id="body" name="comments" rows="4" cols="50" placeholder="Write something"></textarea><br>
+        <button type="submit" style="margin-top: 10px;" class="btn"> + Create Post</button>
+      </form>
+    </div>
+  </article>
+
+  <article class="posts">
+    <search>
+      <form action="/search-results" method="GET">
+        
+        <input type="search" id="search" name="q" placeholder="Search...">
+        <button type="submit" class="search-btn">
+          <span>&#x1F50D;</span>
+        </button>
+        <label for="site-search" class="visually-hidden" style="color: rgba(18, 36, 51, 0.447);">Search for users</label>
+      </form>
+    </search>
+    
+    <div id="post-header" class="post-header"></div>
+    <div id="posted" class="posted">
+      
+    </div>
+  </article>
+</section>
 
 </body>
 </html>

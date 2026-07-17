@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "userid": 1,
+        "title": "What Is the Cloud, Really?",
+        "body": "The just means storing data and running software on someone else's servers instead of your own device. When you save a file to Google Drive or stream a movie on Netflix, you're using cloud computing."
+    },
+    {
+        "id": 2,
+        "userid": 1,
+        "title": "Understanding IP Addresses",
+        "body": "Every device on a network has a unique IP address, like a mailing address for data. It's how your phone, laptop, and router know where to send and receive information."
+    },
+    {
+        "id": 3,
+        "userid": 1,
+        "title": "Wi-Fi vs. Bluetooth",
+        "body": "Wi-Fi connects devices to the internet over longer ranges and higher speeds, while Bluetooth is for short-range, low-power connections like pairing headphones or a mouse."
+    },
+    {
+        "id": 4,
+        "userid": 2,
+        "title": "What Does RAM Actually Do?",
+        "body": "RAM (Random Access Memory) is short-term memory your computer uses to run programs. More RAM means you can run more apps smoothly at once, but it doesn't store files permanently."
+    },
+    {
+        "id": 5,
+        "userid": 2,
+        "title": "SSD vs. HDD Storage",
+        "body": "SSDs (solid-state drives) use flash memory and are much faster with no moving parts, while HDDs (hard disk drives) use spinning disks and are typically cheaper for large storage."
+    },
+    {
+        "id": 6,
+        "userid": 2,
+        "title": "What Is a BIOS/UEFI?",
+        "body": "The BIOS or UEFI is the first software that runs when you turn on a computer. It checks hardware and hands control over to the operating system to finish booting."
+    },
+    {
+        "id": 7,
+        "userid": 3,
+        "title": "Understanding Firewalls",
+        "body": "A firewall monitors incoming and outgoing network traffic and blocks anything that looks unauthorized or malicious, acting like a security guard for your device or network."
+    },
+    {
+        "id": 8,
+        "userid": 3,
+        "title": "What Is Two-Factor Authentication (2FA)?",
+        "body": "2FA adds a second layer of login security beyond just a password, usually a code sent to your phone, making it much harder for someone else to access your account."
+    },
+    {
+        "id": 9,
+        "userid": 3,
+        "title": "How Passwords Get Stolen",
+        "body": "Common methods include phishing emails, data breaches at companies, and weak/reused passwords. Using a password manager and unique passwords per site reduces risk significantly."
+    },
+    {
+        "id": 10,
+        "userid": 4,
+        "title": "What Is Malware?",
+        "body": "Malware is any malicious software designed to damage, disrupt, or gain unauthorized access to a device — includes viruses, ransomware, spyware, and trojans."
+    },
+    {
+        "id": 11,
+        "userid": 4,
+        "title": "Understanding VPNs",
+        "body": "A VPN (Virtual Private Network) encrypts your internet traffic and routes it through a remote server, hiding your activity and location from your internet provider and others on the network."
+    },
+    {
+        "id": 12,
+        "userid": 4,
+        "title": "What Is an Operating System?",
+        "body": "The OS (like Windows, macOS, or Linux) manages hardware and software resources on a device and provides the interface you interact with daily."
+    },
+    {
+        "id": 13,
+        "userid": 5,
+        "title": "File Extensions Explained",
+        "body": "The letters after a filename's dot (like .docx, .pdf, .jpg) tell your computer what type of file it is and which program should open it"
+    },
+    {
+        "id": 14,
+        "userid": 5,
+        "title": "What Is a Driver?",
+        "body": "A driver is software that lets your operating system communicate with hardware like printers, graphics cards, or webcams. Outdated drivers are a common cause of device malfunctions."
+    },
+    {
+        "id": 15,
+        "userid": 5,
+        "title": "Understanding Bandwidth vs. Speed",
+        "body": "Bandwidth is how much data can travel over a connection at once (like a highway's number of lanes), while speed is how fast that data moves."
+    },
+    {
+        "id": 16,
+        "userid": 6,
+        "title": "What Is Cache Memory?",
+        "body": "Cache stores frequently used data close to the processor for quick access, speeding up performance. Clearing your browser cache can sometimes fix loading issues."
+    },
+    {
+        "id": 17,
+        "userid": 6,
+        "title": "How Search Engines Work",
+        "body": "Search engines use automated programs called crawlers to scan and index web pages, then rank results based on relevance and hundreds of other factors when you search."
+    },
+    {
+        "id": 18,
+        "userid": 6,
+        "title": "What Is an API?",
+        "body": "An API (Application Programming Interface) lets different software programs communicate with each other, like how a weather app pulls data from a weather service."
+    },
+    {
+        "id": 19,
+        "userid": 7,
+        "title": "Understanding USB-C",
+        "body": "USB-C is a universal connector type that can handle charging, data transfer, and video output, replacing older USB and charging port standards on most modern devices."
+    },
+    {
+        "id": 20,
+        "userid": 7,
+        "title": "What Is Encryption?",
+        "body": "Encryption scrambles data so only someone with the correct key can read it, protecting sensitive information like passwords, messages, and financial data from unauthorized access."
+    },
+    {
+        "id": 21,
+        "userid": 7,
+        "title": "Cloud Backup vs. Local Backup",
+        "body": "Cloud backups store copies of your files on remote servers accessible from anywhere, while local backups (external drives) keep copies physically with you — ideally, you use both"
+    },
+    {
+        "id": 22,
+        "userid": 8,
+        "title": "What Is a CPU?",
+        "body": "The CPU (Central Processing Unit) is the brain of the computer, executing instructions and performing calculations that make software run."
+    },
+    {
+        "id": 23,
+        "userid": 8,
+        "title": "Understanding Software Updates",
+        "body": "Updates often include security patches, bug fixes, and new features. Delaying updates, especially security ones, leaves devices vulnerable to known exploits."
+    },
+    {
+        "id": 24,
+        "userid": 8,
+        "title": "What Is Phishing?",
+        "body": "Phishing is a scam where attackers impersonate trusted sources (like a bank or coworker) via email or text to trick you into revealing personal information or clicking malicious links"
+    },
+    {
+        "id": 25,
+        "userid": 9,
+        "title": "Cookies and Browser Tracking",
+        "body": "Cookies are small files websites store on your browser to remember login info or preferences, but they're also used to track browsing behavior across sites for advertising."
+    },
+    {
+        "id": 26,
+        "userid": 9,
+        "title": "What Is a Blue Screen of Death (BSOD)?",
+        "body": "A BSOD is a Windows error screen indicating a serious system crash, usually caused by hardware failure, driver conflicts, or corrupted system files."
+    },
+    {
+        "id": 27,
+        "userid": 9,
+        "title": "Understanding Boot Devices",
+        "body": "A boot device is the drive a computer loads its operating system from at startup. Errors like Boot Device Not Found occur when the BIOS can't detect a valid OS on any connected drive. "
+    },
+    {
+        "id": 28,
+        "userid": 1,
+        "title": "Test Post",
+        "body": "Persisted via API"
+    }
+]

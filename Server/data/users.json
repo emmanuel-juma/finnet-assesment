@@ -10,5 +10,101 @@
             "street": "Moi Avenue",
             "city" : "Nairobi"
         }
+    },
+    {
+        "id": 2,
+        "name": "Christine Waithera",
+        "email":"christine@fineapp.com",
+        "company": {
+            "name": "Innovative Labs"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Joram Charles",
+        "email":"joram@fineapp.com",
+        "company": {
+            "name": "Fine technologies"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Dennis Musembi",
+        "email":"dennis@fineapp.com",
+        "company": {
+            "name": "Fine technologies"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Celina Odep",
+        "email":"celina@fineapp.com",
+        "company": {
+            "name": "Bright Future Ltd"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Cecilia Chepchumba",
+        "email":"cecilia@fineapp.com",
+        "company": {
+            "name": "Future Engineers"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Lex Luther",
+        "email":"lexus@fineapp.com",
+        "company": {
+            "name": "Lux Technologies"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 8,
+        "name": "Kelvin klein",
+        "email":"K.klein@fineapp.com",
+        "company": {
+            "name": "Bright Future Ltd"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
+    },
+    {
+        "id": 9,
+        "name": "Elizabeth Jacobs",
+        "email":"LizJack@fineapp.com",
+        "company": {
+            "name": "Bright Future Ltd"
+        },
+        "address":{
+            "street": "Moi Avenue",
+            "city" : "Nairobi"
+        }
     }
 ]
