@@ -1,0 +1,216 @@
+:root {
+    --bg-primary: #07070d;
+    --bg-secondary: #161637;
+    --primary: #3b82f6;
+    --radius: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #f4f4f4;
+    color: #111827;
+    line-height: 1.7;
+}
+
+/* ====================== HEADER ====================== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(16px);
+    background: rgba(244, 244, 244, 0.95);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.nav {
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: min(92%, 1200px);
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #000;
+}
+
+nav {
+    display: flex;
+    gap: 2.5rem;
+}
+
+nav a {
+    color: #111827;
+    font-weight: 500;
+    text-decoration: none;
+    position: relative;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #3b82f6;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ====================== MAIN CONTENT ====================== */
+#main {
+    width: min(92%, 1200px);
+    margin: 150px auto 80px;
+}
+
+.heading h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.heading p {
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+/* User Cards */
+#random-users {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.user-card {
+    background: white;
+    border-radius: 22px;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: all 0.35s;
+}
+
+.user-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15);
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #c7d2fe, #dbeafe);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #3b82f6;
+}
+
+.user-name {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.user-email, .user-company {
+    color: #64748b;
+    margin-bottom: 0.4rem;
+}
+
+.profile-btn {
+    width: 100%;
+    padding: 1rem;
+    background: #e5e8ef;
+    color: #111827;
+    border: none;
+    border-radius: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s;
+}
+
+.profile-btn:hover {
+    background: #3b82f6;
+    color: white;
+}
+
+/* Posts & Forms */
+.sign-up, .posts {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 2rem;
+}
+
+.sign-up form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sign-up input,
+.sign-up textarea {
+    padding: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+}
+
+.sign-up button {
+    padding: 14px 40px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.post-card {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid #f3f4f6;
+}
+
+.profile-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 22px;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #main { margin-top: 120px; }
+    .heading h1 { font-size: 2.2rem; }
+}

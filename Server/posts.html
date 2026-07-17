@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINE Dashboard - Posts</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="nav">
+      <div class="logo">🔎 FINE Dashboard</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="posts.html">Posts</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="sign-up">
+      <form id="create-post-form-global">
+        <input type="text" id="title" placeholder="Enter post title" required>
+        <textarea id="body" rows="5" placeholder="Write something..." required></textarea>
+        <button type="submit">+ Create Post</button>
+      </form>
+    </div>
+
+    <div class="posts">
+      <h2>All Posts</h2>
+      <div id="posted"></div>
+    </div>
+  </main>
+</body>
+</html>

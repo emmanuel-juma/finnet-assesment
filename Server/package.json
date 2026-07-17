@@ -1,17 +1,13 @@
 {
-  "name": "server",
+  "name": "finnet-fine-dashboard",
   "version": "1.0.0",
-  "description": "",
-  "main": "Server.js",
+  "description": "FinnetTrust Full-Stack Assessment",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node Server.js"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.2.1"
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
   }
 }

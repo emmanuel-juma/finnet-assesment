@@ -3,38 +3,58 @@ const cors = require("cors");
 const fs = require("fs/promises");
 const path = require("path");
 
-const users = require("./data/users.json");
-const postsFile = path.join(__dirname, "data", "posts.json");
-
 const app = express();
+const PORT = 3000;
 
 app.use(cors());
 app.use(express.json());
 
+const dataDir = path.join(__dirname, "data");
+const usersFile = path.join(dataDir, "users.json");
+const postsFile = path.join(dataDir, "posts.json");
+
+let users = [];
+
+// Load users
+async function loadUsers() {
+  try {
+    const content = await fs.readFile(usersFile, "utf8");
+    users = JSON.parse(content);
+    console.log(`Loaded ${users.length} users`);
+  } catch (err) {
+    console.error("Error loading users:", err);
+  }
+}
+
 async function readPosts() {
-  const content = await fs.readFile(postsFile, "utf8");
-  return JSON.parse(content);
+  try {
+    const content = await fs.readFile(postsFile, "utf8");
+    return JSON.parse(content);
+  } catch (err) {
+    console.error("Error reading posts:", err);
+    return [];
+  }
 }
 
 async function writePosts(posts) {
-  await fs.writeFile(postsFile, JSON.stringify(posts, null, 4), "utf8");
+  try {
+    await fs.writeFile(postsFile, JSON.stringify(posts, null, 4), "utf8");
+  } catch (err) {
+    console.error("Error writing posts:", err);
+  }
 }
 
+// === API Endpoints ===
 app.get("/api/users", (req, res) => {
   res.json(users);
 });
 
 app.get("/api/users/:userId", (req, res) => {
   const userId = Number(req.params.userId);
+  if (Number.isNaN(userId)) return res.status(400).json({ error: "Invalid userId" });
 
-  if (Number.isNaN(userId)) {
-    return res.status(400).json({ error: "Invalid userId" });
-  }
-
-  const user = users.find((item) => item.id === userId);
-  if (!user) {
-    return res.status(404).json({ error: "User not found" });
-  }
+  const user = users.find(u => u.id === userId);
+  if (!user) return res.status(404).json({ error: "User not found" });
 
   res.json(user);
 });
@@ -46,13 +66,10 @@ app.get("/api/posts", async (req, res) => {
 
 app.get("/api/users/:userId/posts", async (req, res) => {
   const userId = Number(req.params.userId);
-
-  if (Number.isNaN(userId)) {
-    return res.status(400).json({ error: "Invalid userId" });
-  }
+  if (Number.isNaN(userId)) return res.status(400).json({ error: "Invalid userId" });
 
   const posts = await readPosts();
-  const userPosts = posts.filter((post) => post.userid === userId);
+  const userPosts = posts.filter(p => p.userid === userId);
   res.json(userPosts);
 });
 
@@ -60,26 +77,21 @@ app.post("/api/users/:userId/posts", async (req, res) => {
   const userId = Number(req.params.userId);
   const { title, body } = req.body;
 
-  if (Number.isNaN(userId)) {
-    return res.status(400).json({ error: "Invalid userId" });
-  }
+  if (Number.isNaN(userId)) return res.status(400).json({ error: "Invalid userId" });
+  if (!title || !title.trim()) return res.status(400).json({ error: "Title is required" });
+  if (!body || !body.trim()) return res.status(400).json({ error: "Body is required" });
 
-  if (!title || !body) {
-    return res.status(400).json({ error: "Title and body are required" });
-  }
-
-  const user = users.find((item) => item.id === userId);
-  if (!user) {
-    return res.status(404).json({ error: "User not found" });
-  }
+  const user = users.find(u => u.id === userId);
+  if (!user) return res.status(404).json({ error: "User not found" });
 
   const posts = await readPosts();
-  const nextId = posts.length ? Math.max(...posts.map((post) => post.id)) + 1 : 1;
+  const nextId = posts.length ? Math.max(...posts.map(p => p.id)) + 1 : 1;
+
   const newPost = {
     id: nextId,
     userid: userId,
-    title,
-    body,
+    title: title.trim(),
+    body: body.trim()
   };
 
   posts.push(newPost);
@@ -88,8 +100,10 @@ app.post("/api/users/:userId/posts", async (req, res) => {
   res.status(201).json(newPost);
 });
 
-app.use(express.static(path.join(__dirname, "../")));
+// Serve frontend
+app.use(express.static(__dirname));
 
-app.listen(3000, () => {
-  console.log("Server running on port 3000");
+app.listen(PORT, async () => {
+  await loadUsers();
+  console.log(`🚀 Server running on http://localhost:${PORT}`);
 });
